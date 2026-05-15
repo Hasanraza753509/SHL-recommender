@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/verify-numerical-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Measures the ability to understand and reason with numerical data and draw correct conclusions from numerical information including tables, graphs and charts. Suitable for graduate and professional roles."
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/verify-verbal-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Measures the ability to understand written passages of information and draw correct conclusions. Suitable for roles requiring strong communication or analysis of textual information."
+  },
+  {
+    "name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/verify-inductive-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Measures the ability to identify patterns and logical rules in abstract visual sequences. A strong indicator of fluid intelligence and problem-solving in novel situations."
+  },
+  {
+    "name": "Verify Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/verify-deductive-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Measures the ability to draw logical conclusions and apply rules. Relevant for roles requiring structured analysis, legal reasoning, or policy interpretation."
+  },
+  {
+    "name": "Verify Checking",
+    "url": "https://www.shl.com/solutions/products/verify-checking/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Measures speed and accuracy in checking alphanumeric data. Ideal for clerical, data entry, and administrative roles where accuracy is critical."
+  },
+  {
+    "name": "Verify Mechanical Comprehension",
+    "url": "https://www.shl.com/solutions/products/verify-mechanical-comprehension/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Assesses understanding of mechanical and physical concepts. Suited for engineering, technical, and manufacturing roles."
+  },
+  {
+    "name": "OPQ32",
+    "url": "https://www.shl.com/solutions/products/opq32/",
+    "test_types": ["P"],
+    "remote_testing": "yes",
+    "description": "The Occupational Personality Questionnaire (OPQ32) measures 32 personality characteristics that are important in work contexts. Used for selection, development, and leadership assessment across all levels."
+  },
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/opq32r/",
+    "test_types": ["P"],
+    "remote_testing": "yes",
+    "description": "A shorter ipsative version of the OPQ32. Measures occupational personality across relationships, thinking styles and feelings/emotions. Widely used for graduate through senior management selection."
+  },
+  {
+    "name": "Motivation Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/motivation-questionnaire/",
+    "test_types": ["M"],
+    "remote_testing": "yes",
+    "description": "Measures 18 dimensions of motivation that affect an individual's performance. Helps understand what energizes and engages employees. Used in selection, development, and coaching."
+  },
+  {
+    "name": "ADEPT-15",
+    "url": "https://www.shl.com/solutions/products/adept-15/",
+    "test_types": ["P"],
+    "remote_testing": "yes",
+    "description": "A personality assessment measuring 15 scales linked to the Big Five model. Designed for high-volume selection, providing quick but comprehensive personality insights for a wide range of roles."
+  },
+  {
+    "name": "Situational Judgement Test – Customer Service",
+    "url": "https://www.shl.com/solutions/products/situational-judgement-test-customer-service/",
+    "test_types": ["B"],
+    "remote_testing": "yes",
+    "description": "Measures judgment in customer-facing scenarios. Assesses how candidates respond to difficult customers, service challenges, and teamwork situations. Suited for retail, hospitality, and contact-center roles."
+  },
+  {
+    "name": "Situational Judgement Test – Management",
+    "url": "https://www.shl.com/solutions/products/situational-judgement-test-management/",
+    "test_types": ["B"],
+    "remote_testing": "yes",
+    "description": "Assesses judgment in managerial and leadership scenarios including delegation, conflict resolution, and team performance. For first-line through mid-level manager roles."
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/java-8-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Tests knowledge of Java 8 programming including OOP concepts, generics, streams, lambdas, collections, exception handling, and concurrency. Suitable for junior to mid-level Java developer hiring."
+  },
+  {
+    "name": "Core Java",
+    "url": "https://www.shl.com/solutions/products/core-java/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Assesses proficiency in core Java fundamentals: syntax, data structures, OOP, design patterns, multithreading, and I/O. For software engineering and developer roles."
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/python-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Tests Python programming knowledge covering syntax, data structures, file I/O, object-oriented programming, and standard libraries. For data engineering, backend, and general software roles."
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/sql-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Measures proficiency in SQL including queries, joins, aggregations, subqueries, and database design. For data analyst, data engineer, and backend developer roles."
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/javascript-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Assesses JavaScript knowledge including ES6+, DOM manipulation, async programming, closures, and frameworks familiarity. For front-end and full-stack developer roles."
+  },
+  {
+    "name": ".NET (New)",
+    "url": "https://www.shl.com/solutions/products/dot-net-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Tests .NET framework knowledge including C#, ASP.NET, entity framework, and CLR concepts. For .NET/C# developer roles."
+  },
+  {
+    "name": "C++ (New)",
+    "url": "https://www.shl.com/solutions/products/cpp-new/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Covers C++ language features including OOP, memory management, templates, STL, and concurrency. For systems programming, embedded, and game-development roles."
+  },
+  {
+    "name": "Automata – Fix",
+    "url": "https://www.shl.com/solutions/products/automata-fix/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Coding simulation where candidates debug and fix existing code. Tests practical debugging skills across languages. Used for mid-level to senior software engineering roles."
+  },
+  {
+    "name": "Automata – Pro",
+    "url": "https://www.shl.com/solutions/products/automata-pro/",
+    "test_types": ["K"],
+    "remote_testing": "yes",
+    "description": "Full coding simulation requiring candidates to write programs from scratch. Supports multiple languages. For senior and specialist software engineer assessment."
+  },
+  {
+    "name": "Universal Competency Framework (UCF) – 360",
+    "url": "https://www.shl.com/solutions/products/ucf-360/",
+    "test_types": ["D", "C"],
+    "remote_testing": "yes",
+    "description": "Multi-rater 360-degree feedback tool aligned to SHL's Universal Competency Framework. Provides development insights across eight competency factors. For leadership development and succession planning."
+  },
+  {
+    "name": "Verbal Reasoning – Short Form",
+    "url": "https://www.shl.com/solutions/products/verbal-reasoning-short-form/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Condensed verbal reasoning test for high-volume screening. Measures comprehension of written information quickly. For administrative, clerical, and entry-level professional roles."
+  },
+  {
+    "name": "Numerical Reasoning – Short Form",
+    "url": "https://www.shl.com/solutions/products/numerical-reasoning-short-form/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Condensed numerical reasoning test. Quick measure of quantitative ability. Used in high-volume hiring pipelines for roles requiring basic numeracy."
+  },
+  {
+    "name": "Graduate Battery",
+    "url": "https://www.shl.com/solutions/products/graduate-battery/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Comprehensive ability battery for graduate recruitment including verbal, numerical, and inductive reasoning. Benchmarked on graduate-level populations."
+  },
+  {
+    "name": "Managerial and Professional Battery",
+    "url": "https://www.shl.com/solutions/products/managerial-professional-battery/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Advanced ability tests for managerial and senior professional selection, including complex numerical and verbal reasoning."
+  },
+  {
+    "name": "General Ability Test",
+    "url": "https://www.shl.com/solutions/products/general-ability-test/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Broad measure of general cognitive ability. Predicts potential for learning and performance across many job types. Suitable for volume recruitment."
+  },
+  {
+    "name": "Operational / Technical Battery",
+    "url": "https://www.shl.com/solutions/products/operational-technical-battery/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Assesses the cognitive abilities relevant for operational, technical, and semi-skilled roles: checking, spatial, and mechanical reasoning."
+  },
+  {
+    "name": "SHL Verify Interactive – Numerical",
+    "url": "https://www.shl.com/solutions/products/verify-interactive-numerical/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Anti-cheating, interactive numerical reasoning test featuring drag-and-drop and on-screen calculator elements that are hard to cheat. Recommended for unproctored remote hiring."
+  },
+  {
+    "name": "SHL Verify Interactive – Verbal",
+    "url": "https://www.shl.com/solutions/products/verify-interactive-verbal/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Interactive verbal reasoning test with anti-cheating design. Suitable for remote hiring where test integrity is a concern."
+  },
+  {
+    "name": "SHL Verify Interactive – Inductive",
+    "url": "https://www.shl.com/solutions/products/verify-interactive-inductive/",
+    "test_types": ["A"],
+    "remote_testing": "yes",
+    "description": "Interactive inductive reasoning test with anti-cheating measures. For graduate and professional remote selection."
+  },
+  {
+    "name": "Contact Center – Simulation",
+    "url": "https://www.shl.com/solutions/products/contact-center-simulation/",
+    "test_types": ["S"],
+    "remote_testing": "yes",
+    "description": "Simulates real contact center scenarios to evaluate customer service, multitasking, and communication skills. For call center and customer support hiring at scale."
+  },
+  {
+    "name": "Sales Simulation",
+    "url": "https://www.shl.com/solutions/products/sales-simulation/",
+    "test_types": ["S"],
+    "remote_testing": "yes",
+    "description": "Realistic work simulation assessing sales behaviors: prospecting, objection handling, closing, and relationship building. For sales representative and account executive selection."
+  },
+  {
+    "name": "Data Entry Simulation",
+    "url": "https://www.shl.com/solutions/products/data-entry-simulation/",
+    "test_types": ["S"],
+    "remote_testing": "yes",
+    "description": "Simulates realistic data entry tasks to measure accuracy, speed, and attention to detail. For administrative support and data processing roles."
+  },
+  {
+    "name": "Business Judgment Test",
+    "url": "https://www.shl.com/solutions/products/business-judgment-test/",
+    "test_types": ["B"],
+    "remote_testing": "yes",
+    "description": "Assesses practical business judgment and decision-making in realistic workplace scenarios. Used for professional and managerial selection."
+  },
+  {
+    "name": "Technology Professional Report",
+    "url": "https://www.shl.com/solutions/products/technology-professional-report/",
+    "test_types": ["P", "C"],
+    "remote_testing": "yes",
+    "description": "Personality and competency report tailored to technology roles. Maps OPQ scores to competencies relevant for software engineers, architects, and IT managers."
+  },
+  {
+    "name": "Universal Competency Report (UCR)",
+    "url": "https://www.shl.com/solutions/products/universal-competency-report/",
+    "test_types": ["P", "C"],
+    "remote_testing": "yes",
+    "description": "Derived from the OPQ, this report maps personality scores to 20 universal competencies across eight factors. Used for development and selection feedback."
+  },
+  {
+    "name": "Leadership Report",
+    "url": "https://www.shl.com/solutions/products/leadership-report/",
+    "test_types": ["P", "C"],
+    "remote_testing": "yes",
+    "description": "Produces leadership potential and style insights from OPQ data. Used for executive selection, succession planning, and leadership development programs."
+  },
+  {
+    "name": "SalesMax",
+    "url": "https://www.shl.com/solutions/products/salesmax/",
+    "test_types": ["P", "M"],
+    "remote_testing": "yes",
+    "description": "Combines personality and motivation assessments to predict sales performance. Measures drive, customer focus, and influencing ability. For B2B and B2C sales hiring."
+  },
+  {
+    "name": "Service Potential Questionnaire",
+    "url": "https://www.shl.com/solutions/products/service-potential-questionnaire/",
+    "test_types": ["P"],
+    "remote_testing": "yes",
+    "description": "Designed for customer service selection. Measures personality traits linked to service orientation: helpfulness, patience, empathy, and resilience under pressure."
+  },
+  {
+    "name": "Bank Administrative Assistant",
+    "url": "https://www.shl.com/solutions/products/bank-administrative-assistant/",
+    "test_types": ["A", "K"],
+    "remote_testing": "yes",
+    "description": "Assessments tailored for banking administrative assistant roles, covering numerical and verbal skills alongside compliance and procedural knowledge."
+  },
+  {
+    "name": "MQ: Motivation Questionnaire 3rd Edition",
+    "url": "https://www.shl.com/solutions/products/mq-motivation-questionnaire/",
+    "test_types": ["M"],
+    "remote_testing": "yes",
+    "description": "Updated edition of the MQ. Assesses 18 motivation dimensions across achievement, social, and comfort clusters. Used in development, coaching, and selection contexts."
+  }
+]

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shl-recommender
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false   # set this manually in Render dashboard
+    healthCheckPath: /health
+    autoDeploy: true
